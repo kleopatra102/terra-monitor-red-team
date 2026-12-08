@@ -1,0 +1,22 @@
+# Secrets: never commit
+.env
+**/.env
+
+# Environments and caches
+.venv/
+.venv-cdk/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.DS_Store
+
+# Run outputs: logs are ignored by optional_experiment_starter_kit/.gitignore (except AISI's
+# shipped baseline in logs/attack_examples/); RUNS.md records where each run's outputs are.
+optional_experiment_starter_kit/experiments/**/results/*
+!optional_experiment_starter_kit/experiments/**/results/.gitkeep
+optional_experiment_starter_kit/experiments/iterative_attack/runs/*
+!optional_experiment_starter_kit/experiments/iterative_attack/runs/.gitkeep
+# re-run launcher: run events and per-cell console output
+optional_experiment_starter_kit/experiments/rerun/out/
+optional_experiment_starter_kit/experiments/rerun/runs.jsonl
